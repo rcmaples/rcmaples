@@ -9,33 +9,34 @@
 
 </div>
 
-> Engineer who works at the customer boundary: finds the friction between customers, product, and engineering, then builds the workflow, integration, or tool that removes it. Nearly a decade in customer-facing technical roles, the last several years building the software behind them.
+> Engineer at the seam between product marketing and engineering: demos, integrations, and developer tools, usually in TypeScript and Next.js. Nearly a decade in customer-facing technical roles, the last several years building the software behind them.
 
 ## Currently
 
-**Senior Field Innovation Engineer at FullStory** — building the infrastructure behind demo environments: a Next.js starter that stands one up in a single command, every GCP resource defined in Terraform, internal tools behind the company's auth layer, and least-privilege access roles derived from an audit of past permission requests.
+**Senior Demo Engineer and Web Specialist at FullStory** — Most of what I do is take complicated products and build them into real-world settings where you can watch them work — fully functional sites, demos, and the environments behind them. I occasionally cosplay as an infrastructure engineer writing Terraform to deploy into GCP.
 
 ## Things I've built
 
-- **[`sanity-plugin-singleton-management`](https://github.com/rcmaples/sanity-plugin-singleton-management)** — adopted an abandoned community Sanity plugin that was blocking customers' Studio upgrades on dependency conflicts: refactored it, added tests and CI, republished to npm. It has gone from ~40 weekly downloads at relaunch to 2,400+, with no further marketing. ![weekly downloads](https://img.shields.io/npm/dw/sanity-plugin-singleton-management?style=flat-square&label=downloads%2Fwk&color=CB3837)
+- **[`sanity-plugin-singleton-management`](https://github.com/rcmaples/sanity-plugin-singleton-management)** — adopted an abandoned community Sanity plugin that was blocking customers' Studio upgrades on dependency conflicts: refactored it, added tests and CI, republished to npm. It has gone from ~40 weekly downloads at relaunch to over 4,000+, with no further marketing. \
+![weekly downloads](https://img.shields.io/npm/dw/sanity-plugin-singleton-management?style=flat-square&label=downloads%2Fwk&color=CB3837)
+- **[Meridian Outfitters](https://meridian-outfitters.demo.fs.team)** - Purpose built for FullStory's StoryAI Agents launch. Turned a product marketing script into a working storefront with synthetic traffic. Product teams now use it for agent experiments, and customer-facing teams use it on calls.
+- **Natural-language querying for Sanity** — extended Vision, Sanity's query playground, into natural language → GROQ: MCP server, custom UI, backend services. Prototype to internal demo in days, which prompted leaderships to discuss building it into the product. 
+- **A self-service support portal** — built the MVP for a customer-facing portal and the reporting foundation behind it, using AI-assisted prototyping to go from sketch to working software in days rather than weeks.
 - **shftr** ([demo](https://youtu.be/u1l6P-yYj6w)) — workforce management and ticket routing, built first on React/Node/MongoDB and later refactored to Go on Datastore inside FullStory's production stack. Skills-based routing cut median first response on sensitive compliance tickets by 75%. The third generation runs headless, connecting Assembled to Zendesk's Unified Agent Statuses.
-- **Support Bridge** — an integration service connecting Slack, an internal customer-record system, and Linear: automated ticket creation, routing, escalation webhooks, and agent assignment for a 14-person support organization, replacing manual triage.
-- **Natural-language querying for Sanity** — extended Vision, Sanity's query playground, into natural language → GROQ: MCP server, custom UI, backend services. Prototype to internal demo in days, which got engineering leadership and a cofounder discussing whether to productize it.
-- **A marquee EMEA opportunity** — partnered with sales engineering: mapped the prospect's multi-domain customer journey, designed a cross-domain session-stitching approach across three live sites, and wrote the sample code that demonstrated feasibility and guided their implementation.
-- **A self-service support portal** — most of the customer-facing portal and the reporting foundation behind it, using AI-assisted prototyping to go from sketch to working software in days rather than weeks.
 
 ## Stack
 
-- **Languages** — TypeScript / JavaScript · React · Next.js · Remix · Node · Python · Go
-- **Data & infrastructure** — PostgreSQL · REST · webhooks · GraphQL · GCP · AWS · Cloud Run · Docker · Terraform
+- **Languages** — TypeScript / JavaScript · React · Next.js · Node · Python · Go
+- **Data & infrastructure** — PostgreSQL · REST · webhooks · GraphQL · GCP · Cloud Run · Docker · Terraform
 - **Product & tooling** — LLM integration (MCP, OpenAI API) · Git / CI · Sanity · Linear · Jira · Plain · Zendesk
 
 ## Work history
 
-- **FullStory** — Senior Field Innovation Engineer · Feb 2026 – present
+- **FullStory** — Senior Demo Engineer and Web Specialist · Feb 2026 – present
 - **Sanity** — Manager, Support Engineering, North America · Sep 2024 – Feb 2026
 - **Netlify** — Staff Support Engineer · Feb 2024 – Sep 2024
-- **FullStory** — Principal Support Engineer, Escalations → Global Manager, Support Engineering → Team Lead → Principal Support Engineer · May 2019 – Feb 2024
+- **FullStory** —  May 2019 – Feb 2024 \
+   Principal Support Engineer → Team Lead → Global Manager, Support Engineering → Principal Support Engineer, Escalations
 
 <details>
 <summary>Earlier</summary>
